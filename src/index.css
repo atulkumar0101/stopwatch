@@ -1,0 +1,83 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body{
+  height: 100vh;
+  background-color: rgb(126, 133, 126);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  
+}
+
+.stopwatch{
+  background-color: rgb(126, 133, 126);
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  border: 5px solid;
+  border-radius: 50px;
+  background-color: white;
+  padding: 30px;
+
+}
+
+.display{
+  display: flex;
+  /* align-items: center; */
+  justify-content: center;
+  font-size: 5rem;
+  font-family: monospace;
+  font-weight: bold;
+  color: hsl(0, 0%, 30%);
+  text-shadow: 2px 2px 2px hsla(0, 0, 0, .75%);
+  margin-bottom: 25px;
+}
+.controls button{
+  font-size: 1.5rem;
+  font-weight: bold;
+  padding: 10px 20px;
+  margin: 5px;
+  /* min-height: 125px; */
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  /* background-color: white; */
+  transition: background-color 0.2s ease;
+}
+
+.start-button{
+  background-color: hsl(115, 100%, 40%);
+}
+.start-button:hover{
+  background-color: hsl(110, 100%, 35%);
+}
+.stop-button{
+  background-color: hsl(10, 90%, 50%);
+}
+.stop-button:hover{
+  background-color: hsl(15, 90%, 45%);
+}
+.reset-button{
+  background-color: hsl(205, 90%, 60%);
+}
+.reset-button:hover{
+  background-color: hsl(210, 90%, 55%);
+}
+.lap-button{
+  color: black;
+  font-weight: bold;
+  background-color: hsl(70, 90%, 60%);
+}
+.lap-button:hover{
+  background-color: hsl(70, 90%, 55%);
+}
+.clearLap-button{
+  background-color: hsl(290, 90%, 60%);
+}
+.clearLap-button:hover{
+  background-color: hsl(290, 90%, 55%);
+}
